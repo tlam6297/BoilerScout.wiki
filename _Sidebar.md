@@ -1,2 +1,0 @@
-* Project Charter
-* Project Backlog
